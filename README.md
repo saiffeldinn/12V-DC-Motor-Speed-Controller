@@ -2,7 +2,6 @@
 
 A PWM motor speed controller built around an NE555 timer, designed and simulated in Proteus and built on real hardware. Speed is adjusted with a potentiometer.
 
-![Real build](build-photo1.jpg)
 ![Real build](build-photo2.jpg)
 
 ## How it works
