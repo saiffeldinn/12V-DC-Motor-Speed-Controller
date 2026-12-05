@@ -2,8 +2,8 @@
 
 A PWM motor speed controller built around an NE555 timer, designed and simulated in Proteus and built on real hardware. Speed is adjusted with a potentiometer.
 
-![Real build](build-photo1.png)
-![Real build](build-photo2.png)
+![Real build](build-photo1.jpg)
+![Real build](build-photo2.jpg)
 
 ## How it works
 The NE555 runs as an astable oscillator and produces a PWM signal. Turning the 100K potentiometer changes the pulse width (duty cycle) while the frequency stays constant, because two diodes steer the capacitor's charge and discharge currents through different parts of the pot. A TIP122 transistor switches the motor with that signal, and a 1N4007 diode across the motor protects the transistor from voltage spikes.
