@@ -32,7 +32,7 @@ Oscilloscope readings in Proteus at three pot positions:
 ![Pot 50%](pot-50.png)
 ![Pot 100%](pot-100.png)
 
-Demo video: [motor-speed-controller.mp4](motor-speed-controller.mp4)
+Demo video: [Watch on YouTube](https://youtu.be/e9EiAP58JBU)
 
 ## Files
 - `12V Motor speed controller.pdsprj`: Proteus project
